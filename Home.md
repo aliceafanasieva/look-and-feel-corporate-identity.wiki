@@ -11,7 +11,7 @@ Ik ga tijdens deze opdracht ook mijn eigen Styleguide maken voor mijn website, o
 Voor mijn Living Styleguide heb ik bijna dezelfde styling toegepast als voor mijn client website.  
 
 **Dit is mijn Client Website:**  
-[_The Client Website_](https://aliceafanasieva.github.io/look-and-feel-custom-properties/)
+[**_The Client Website_**](https://aliceafanasieva.github.io/look-and-feel-custom-properties/)
 
 
 ## Inhoud
