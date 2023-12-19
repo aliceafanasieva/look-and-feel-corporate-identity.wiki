@@ -1,4 +1,4 @@
-# Corporate identity
+# Corporate identity 🌱 
 Deze deeltaak hoort bij de leertaak Look and feel - Corporate identity.  
 
 Welcome to the look-and-feel-corporate-identity wiki!  
