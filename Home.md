@@ -13,12 +13,13 @@ Ik ga tijdens deze opdracht ook mijn eigen Styleguide maken voor mijn website, o
   
  
 
-Dit is mijn living styleguide:  
+**Dit is mijn Living Styleguide:**  
 [**_Living Styleguide_**](https://aliceafanasieva.github.io/look-and-feel-corporate-identity/)  
+
 Voor mijn Living Styleguide heb ik bijna dezelfde styling toegepast als voor mijn client website.  
 
-Dit is mijn client website:  
-[_**The Client Website**_](https://aliceafanasieva.github.io/look-and-feel-custom-properties/)
+** Dit is mijn Client Website:**
+[_The Client Website_](https://aliceafanasieva.github.io/look-and-feel-custom-properties/)
 
 ### Doel van deze opdracht
 Je leert hoe onderdelen van een website op basis van een bestaande huisstijl maakt.
