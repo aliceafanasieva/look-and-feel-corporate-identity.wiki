@@ -13,11 +13,11 @@ Ik ga tijdens deze opdracht ook mijn eigen Styleguide maken voor mijn website, o
   
  
 
-Dit is mijn living styleguide (deze heb ik vanuit repository look-and-feel-corporate-identity gepubliceerd):  
+Dit is mijn living styleguide:  
 [**_Living Styleguide_**](https://aliceafanasieva.github.io/look-and-feel-corporate-identity/)  
 Voor mijn Living Styleguide heb ik bijna dezelfde styling toegepast als voor mijn client website.  
 
-Dit is mijn client website (deze heb ik vanuit repository look-and-feel-custom-properties gepubliceerd):  
+Dit is mijn client website:  
 [_**The Client Website**_](https://aliceafanasieva.github.io/look-and-feel-custom-properties/)
 
 ### Doel van deze opdracht
