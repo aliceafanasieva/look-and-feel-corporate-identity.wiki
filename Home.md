@@ -1,9 +1,17 @@
 # Corporate identity
+Deze deeltaak hoort bij de leertaak Look and feel - Corporate identity.  
 
-Deze deeltaak hoort bij de leertaak Look and feel - Corporate identity.
+Welcome to the look-and-feel-corporate-identity wiki!  
 
-Welcome to the look-and-feel-corporate-identity wiki!
 Ik ga tijdens deze opdracht ook mijn eigen Styleguide maken voor mijn website, omdat ik bij de eerste opzet van de Living Styleguide samen heb gewerkt met klasgenoten om een Styleguide te maken, maar omdat onze visies op hoe de website moet uitzien uitlopen en omdat we uiteindelijk toch apart aan de opdracht van client werken en niet als een groepje, zou ik liever nog een eigen Styleguide maken, die alleen nog bij mijn eigen website zal horen.
+
+## Inhoud
+* [_Analyseren_](https://github.com/aliceafanasieva/look-and-feel-corporate-identity/wiki/2.----Analyseren-💭)
+* [_Ontwerpen_](https://github.com/aliceafanasieva/look-and-feel-corporate-identity/wiki/3.-Ontwerpen-✏%EF%B8%8F)
+* [_Bouwen_](https://github.com/aliceafanasieva/look-and-feel-corporate-identity/wiki/4.-Bouwen)
+* [_Integreren en testen_](https://github.com/aliceafanasieva/look-and-feel-corporate-identity/wiki/5.-Integreren-Testen)
+  
+ 
 
 Dit is mijn living styleguide (deze heb ik vanuit repository look-and-feel-corporate-identity gepubliceerd):  
 [**_Living Styleguide_**](https://aliceafanasieva.github.io/look-and-feel-corporate-identity/)  
@@ -22,10 +30,4 @@ Deze opdracht is done als:
 *  de CSS is gestructureerd en heeft duidelijke conventies
 *  je hebt je werk gedocumenteerd in de Readme en Wiki (met de user story, schetsen, code voorbeelden en uitleg)
 *  de website op Github staat en een live url heeft 
-
-***
-
-## Inhoud
-* [_Analyseren_](https://github.com/aliceafanasieva/look-and-feel-custom-properties/wiki/Analyseren)
-* [_Ontwerpen & Bouwen_](https://github.com/aliceafanasieva/look-and-feel-custom-properties/wiki/Ontwerpen-&-Bouwen)
 
