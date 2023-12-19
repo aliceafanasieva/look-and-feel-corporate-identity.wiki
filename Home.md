@@ -7,3 +7,6 @@ Ik ga tijdens deze opdracht ook mijn eigen Styleguide maken voor mijn website, o
 
 De link naar Styleguide die ik heb gemaakt:  
 [**living-styleguide** ](https://aliceafanasieva.github.io/look-and-feel-corporate-identity/)
+
+De link naar Client-Website waar ik onder andere de custom properties heb toegepast:  
+
